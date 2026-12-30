@@ -1,0 +1,31 @@
+name: Store experience
+description: Share what worked or what went wrong with Pickup Desk Lite.
+title: "[Store experience] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is a public issue. Do not include a store URL, contact details, order data, screenshots with private information, credentials or logs. Any feedback is welcome. No reward or positive rating is expected.
+  - type: dropdown
+    id: usage
+    attributes:
+      label: Where did you try it?
+      options:
+        - Live store with actual customer pickups
+        - Live store before the first pickup
+        - Staging or local test store
+        - I could not install it
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Plugin and WooCommerce versions, if known
+      placeholder: e.g. Pickup Desk Lite 1.0.0 and WooCommerce 11.4
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What happened at checkout or at the counter?
+      description: Describe the result in general terms. Include any problems.
+    validations:
+      required: true

@@ -1,0 +1,38 @@
+# Pickup Desk Lite
+
+A free WordPress plugin for a **single pickup counter** using WooCommerce classic checkout. Customers choose a collection time, and the shop sets how many orders can fit into each half hour.
+
+[Download the installable ZIP](https://github.com/lukaszart88-star/pickup-desk-lite/releases/latest/download/pickup-desk-lite.zip) · [Setup guide](readme.txt) · [Report an issue](https://github.com/lukaszart88-star/pickup-desk-lite/issues/new/choose)
+
+## Is it a fit?
+
+Use it for a pickup-only bakery, florist or shop. It requires WordPress 6.5+, WooCommerce 9.0+, PHP 8.1+ and the classic checkout shortcode. The Checkout Block, express pay, mixed shipping and pickup, subscriptions and multiple locations are outside this edition. Configure local pickup separately. There is no trial, account or license key.
+
+| At the counter | At checkout |
+| --- | --- |
+| Set open days and one daily opening period | Times follow the store time zone |
+| Allow 1–100 orders per half hour | One order takes one place, regardless of item count |
+| Set 0–1440 preparation minutes | Times too close to the current time are omitted |
+| Cancel or fully refund an order | Its place becomes available again if the time is still eligible |
+
+## Start on staging
+
+1. Install the release ZIP under **Plugins → Add New Plugin → Upload Plugin**. Activate WooCommerce first. Pickup selection starts disabled.
+2. Check that your assigned checkout page uses `[woocommerce_checkout]` and offers local pickup only. Switch off accelerated checkout.
+3. Open **WooCommerce → Pickup Desk Lite**. Save the schedule and review the next available times. Enable the requirement and save.
+4. Set capacity to one. Select the same future time in two test sessions. Submit one order, then the other. The second checkout should reject the old selection. Cancel the first test order and refresh to see the time again.
+5. Test your theme and payment gateway in sandbox mode before using it with customers. Keep the schedule stable while bookings are outstanding.
+
+## Feedback from stores
+
+[Share a store experience](https://github.com/lukaszart88-star/pickup-desk-lite/issues/new?template=merchant-experience.yml) if you tried the plugin. The form distinguishes test installations from live use. Problems and unsuccessful installations are useful feedback too. Do not post customer information, order IDs, screenshots containing private data, access credentials or store URLs.
+
+## Data and compatibility
+
+Booking positions are held in a local database table with a unique key for each time and seat. The order keeps the pickup timestamp and label. The plugin does not send usage statistics. Both legacy and high-performance order storage (HPOS) are supported. [Read about data retention and operational limits](readme.txt).
+
+The full edition and Lite have separate data. Finish outstanding reservations before switching. Do not run both editions at once.
+
+## License
+
+[GPL-2.0-or-later](LICENSE). This independent extension is maintained by STAY STRONG UNIVERSITY.
