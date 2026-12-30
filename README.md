@@ -2,9 +2,32 @@
 
 A free WordPress plugin for a **single pickup counter** using WooCommerce classic checkout. Customers choose a collection time, and the shop sets how many orders can fit into each half hour.
 
-[Download the installable ZIP](https://github.com/lukaszart88-star/pickup-desk-lite/releases/latest/download/pickup-desk-lite.zip) · [Setup guide](readme.txt) · [Report an issue](https://github.com/lukaszart88-star/pickup-desk-lite/issues/new/choose)
+**[Try Lite in WordPress Playground](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/lukaszart88-star/pickup-desk-lite/80016bf5dcd07d05a763e70cf89aa405a65ad168/docs/playground.json)** · [Download the installable ZIP](https://github.com/lukaszart88-star/pickup-desk-lite/releases/latest/download/pickup-desk-lite.zip) · [Setup guide](readme.txt) · [Report an issue](https://github.com/lukaszart88-star/pickup-desk-lite/issues/new/choose)
 
-## Is it a fit?
+The demo opens a temporary WooCommerce store in your browser. Open the time selector, change **Orders per window** from 4 to 2 and click **Save Changes**. The available times should now show two places each. This preview creates no order or payment. If the session disconnects, reopen the demo to start fresh.
+
+## Which edition fits your store?
+
+For one counter and a regular weekly schedule, start with Lite. If a bakery needs different pickup limits at two branches, wants to close just one for a holiday or needs a list of upcoming pickups, see **[Pickup Desk on Contra · $35 once](https://contra.com/products/9OlOmYfK-pickup-desk-for-woo-commerce-or-time-slot-capacity-plugin)**.
+
+| Feature | Lite · Free | Full · $35 one time |
+| --- | --- | --- |
+| Locations | One | Up to five, each with its own hours and capacity |
+| Window length | 30 minutes | 15, 30 or 60 minutes |
+| Order limit | 1–100 per window | 1–50 per location per window |
+| Preparation time | Up to 24 hours | Up to seven days |
+| Schedule | Weekly hours | Weekly hours and date-specific closures |
+| Staff view | Pickup time on each order | Next 100 pickups with links to orders |
+
+Both editions require a pickup-only, single-site store with classic checkout. There is no automatic migration between editions.
+
+### What happens when the last place is booked?
+
+The front counter accepts two orders at 09:00. The second order takes 09:00 off the list for that counter. A cancellation makes it available again while the time is still eligible. The side entrance has its own limit. This illustrated example uses test orders from the full edition.
+
+![Test store showing the last place being taken and then released, followed by the edition comparison](docs/slot-demo.gif)
+
+## Is Lite a fit?
 
 Use it for a pickup-only bakery, florist or shop. It requires WordPress 6.5+, WooCommerce 9.0+, PHP 8.1+ and the classic checkout shortcode. The Checkout Block, express pay, mixed shipping and pickup, subscriptions and multiple locations are outside this edition. Configure local pickup separately. There is no trial, account or license key.
 
